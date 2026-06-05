@@ -1,4 +1,5 @@
-void main (){
+void main ()
+{
   String fname ="";
   int age =20;
   double high=175.5;
